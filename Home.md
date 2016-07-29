@@ -1,1 +1,1 @@
-Welcome to the aikoncwd-rpi-mediacenter wiki!
+Welcome to the aikoncwd-rpi-mediacenter [wiki!](2222)
